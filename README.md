@@ -9,7 +9,7 @@ Este projeto demonstra a implementação do padrão **DAO (Data Access Object)**
 - Implementar o padrão **DAO** para separar lógica de negócio e acesso a dados.
 - Realizar operações **CRUD** usando **JDBC** puro com MySQL.
 - Estruturar o projeto com **entidades**, **interfaces DAO**, e **implementações**.
-- Configurar conexão com MySQL via **XAMPP** para desenvolvimento local.
+- Configurar conexão com MySQL via **XAMPP** e gerenciar o banco com **MySQL Workbench** para desenvolvimento local.
 - Demonstrar boas práticas de tratamento de exceções e fechamento de recursos.
 
 ## 🛠️ Tecnologias Utilizadas
@@ -17,7 +17,7 @@ Este projeto demonstra a implementação do padrão **DAO (Data Access Object)**
 |---------------------|---------------------------------------------|
 | **Java 17**         | Linguagem principal                         |
 | **JDBC**            | API para acesso a bancos relacionais        |
-| **MySQL (XAMPP)**   | Banco de dados relacional para desenvolvimento |
+| **MySQL (XAMPP, MySQL Workbench)** | Banco de dados relacional e ferramenta de gerenciamento |
 | **Maven**           | Gerenciamento de dependências e build       |
 | **Spring Tools Suite (STS)** | IDE para desenvolvimento          |
 
@@ -33,10 +33,12 @@ Este projeto demonstra a implementação do padrão **DAO (Data Access Object)**
    - Java 17 (JDK).
    - Maven instalado.
    - XAMPP (MySQL rodando na porta 3306).
+   - MySQL Workbench para gerenciamento do banco.
    - STS ou IDE compatível.
 
 2. **Configuração do Banco**:
    - Inicie o MySQL no XAMPP.
+   - Abra o MySQL Workbench e conecte-se ao servidor MySQL (localhost:3306, usuário padrão: `root`, senha: definida no XAMPP).
    - Crie o banco de teste:
      ```sql
      CREATE DATABASE demo_dao;
@@ -75,7 +77,7 @@ Este projeto demonstra a implementação do padrão **DAO (Data Access Object)**
 
 5. **Testes**:
    - Execute `Main.main()` para ver operações de inserção, busca, atualização e exclusão.
-   - Verifique o banco MySQL para confirmar as alterações.
+   - Use o MySQL Workbench para verificar as alterações no banco.
 
 ## 💻 Exemplo de Código
 ```java
@@ -156,7 +158,7 @@ public class Main {
 ## 👨‍💻 Autor
 **Rafael Batista**  
 Desenvolvedor em formação, apaixonado por Java, padrões de projeto e persistência de dados.  
-📍 [GitHub](https://github.com/RafaBatista21) | 📧 Contato: rafa.rbf@hotmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/rafael-batista-dev21/)
+📍 [GitHub](https://github.com/RafaBatista21) | 📧 Contato: rafa.rbf@hotmail.com | 🔗 [LinkedIn]([https://www.linkedin.com/in/rafael-batista](https://www.linkedin.com/in/rafael-batista-dev21/))
 
 ## 📜 Licença
 [MIT License](LICENSE) - Use e modifique livremente o projeto.
